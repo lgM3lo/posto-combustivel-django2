@@ -1,0 +1,51 @@
+
+body {
+  font-family: "Public Sans", sans-serif;
+}
+
+.table > :not(caption) > * > * {
+  vertical-align: middle;
+}
+
+.card .table {
+  margin-bottom: 0;
+}
+
+.page-header-card {
+  border: 0;
+  box-shadow: none;
+  margin-bottom: 1.5rem;
+  background: transparent;
+}
+
+.page-header-card .card-body {
+  padding: 0;
+}
+
+.page-actions {
+  gap: 0.5rem;
+}
+
+.app-brand-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(105, 108, 255, 0.16);
+  color: #696cff;
+  font-size: 1.25rem;
+}
+
+.authentication-wrapper .card {
+  box-shadow: 0 0.25rem 1rem rgba(161, 172, 184, 0.45);
+}
+
+.alert {
+  border: 0;
+}
+
+.pagination {
+  margin-bottom: 0;
+}

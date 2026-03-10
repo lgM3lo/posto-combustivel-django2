@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% load django_bootstrap5 %}
+
+{% block title %}Cadastro de Bomba - Posto Gestão{% endblock %}
+
+{% block content %}
+<div class="card page-header-card">
+    <div class="card-body">
+        <h4 class="fw-bold mb-1">Cadastro de Bomba</h4>
+        <p class="mb-0 text-muted">Preencha os dados abaixo para salvar o registro.</p>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <form method="post">
+            {% csrf_token %}
+            {% bootstrap_form form %}
+            <div class="mt-4 d-flex flex-wrap page-actions">
+                <button type="submit" class="btn btn-primary">Salvar</button>
+                <a href="{% url 'bomba_list' %}" class="btn btn-outline-secondary">Cancelar</a>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}
